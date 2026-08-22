@@ -1,5 +1,5 @@
 export default function handler(req, res) {
-  const clientId = process.env.GITHUB_OAUTH_CLIENT_ID;
+  const clientId = "Ov231iP8xkame78uQcpX";
   const host = req.headers.host;
   const protocol = host.includes('localhost') ? 'http' : 'https';
   const redirectUri = `${protocol}://${host}/api/callback`;
