@@ -1,9 +1,9 @@
 backend:
   name: github
-  repo: your-github-username/your-repo-name # TODO: عدّلها لاسم الـ repo بتاعك
+  repo: markmagdy1-wq/my-portfolio
   branch: main
-  base_url: https://your-vercel-domain.vercel.app # TODO: عدّلها للدومين الحقيقي بتاعك بعد أول Deploy
-  auth_endpoint: api/auth
+  base_url: https://netlify.com
+  auth_endpoint: /auth
 
 media_folder: "public/images/uploads"
 public_folder: "/images/uploads"
@@ -17,11 +17,7 @@ collections:
     format: "json"
     fields:
       - { label: "اسم المشروع", name: "title", widget: "string" }
-      - { label: "صورة الغلاف", name: "image", widget: "image" }
+      - { label: "صورة المشروع", name: "image", widget: "image" }
       - { label: "وصف مختصر", name: "description", widget: "text" }
       - { label: "رابط المشروع (اختياري)", name: "link", widget: "string", required: false }
-      - label: "التقنيات المستخدمة"
-        name: "tags"
-        widget: "list"
-        required: false
       - { label: "تاريخ الإضافة", name: "date", widget: "datetime" }
