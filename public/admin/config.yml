@@ -2,8 +2,8 @@ backend:
   name: github
   repo: markmagdy1-wq/my-portfolio
   branch: main
-  base_url:  https://my-portfolio-zeta-steel-31.vercel.app
-  auth_endpoint: /api/auth
+  base_url:  //netlify.com
+  auth_endpoint: /auth
 client_id: "Ov23liP8xkame78uQcpX"
 media_folder: "public/images/uploads"
 public_folder: "/images/uploads"
